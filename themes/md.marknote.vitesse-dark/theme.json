@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.vitesse-dark",
+  "name": "Vitesse Dark",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Anthony Fu's Vitesse in dark: near-black ground, warm grey text, muted reds and greens.",
+  "homepage": "https://github.com/antfu/vscode-theme-vitesse",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#0F0F0F",
+      "panel": "transparent",
+      "pane": "#121212",
+      "dialog": "#121212"
+    },
+    "accent": {
+      "color": "#4D9375",
+      "ink": "#121212"
+    },
+    "editor": {
+      "bg": "#121212",
+      "activeLine": "#181818",
+      "selection": "#2A2A2A",
+      "gutter": "#6A6A6A",
+      "fg": "#DBD7CA",
+      "fgStrong": "#FFFFFF",
+      "comment": "#758575",
+      "string": "#C98A7D",
+      "regexp": "#C4704F",
+      "number": "#4C9A91",
+      "keyword": "#CB7676",
+      "operator": "#BD976A",
+      "func": "#80A665",
+      "type": "#5DA994",
+      "heading": "#4D9375",
+      "link": "#4D9375",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#DBD7CA",
+      "fgSecondary": "#B4B1A6",
+      "bg": "#121212",
+      "codeBg": "#0F0F0F",
+      "codeBorder": "#262626",
+      "quoteBorder": "#4D9375",
+      "quoteBg": "#0F0F0F",
+      "link": "#4D9375",
+      "rule": "#262626",
+      "tocBg": "#181818",
+      "headerBg": "#0F0F0F",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

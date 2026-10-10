@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.ayu-dark",
+  "name": "Ayu Dark",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Ayu's dark theme: near-black ground with its warm orange, green and amber.",
+  "homepage": "https://github.com/ayu-theme/ayu-colors",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#0D1017",
+      "panel": "transparent",
+      "pane": "#0B0E14",
+      "dialog": "#0B0E14"
+    },
+    "accent": {
+      "color": "#E6B450",
+      "ink": "#0B0E14"
+    },
+    "editor": {
+      "bg": "#0B0E14",
+      "activeLine": "#131721",
+      "selection": "#1B3A5B",
+      "gutter": "#6C7380",
+      "fg": "#BFBDB6",
+      "fgStrong": "#FFFFFF",
+      "comment": "#6C7380",
+      "string": "#AAD94C",
+      "regexp": "#95E6CB",
+      "number": "#D2A6FF",
+      "keyword": "#FF8F40",
+      "operator": "#F29668",
+      "func": "#FFB454",
+      "type": "#59C2FF",
+      "heading": "#39BAE6",
+      "link": "#39BAE6",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#BFBDB6",
+      "fgSecondary": "#A0A5AE",
+      "bg": "#0B0E14",
+      "codeBg": "#0D1017",
+      "codeBorder": "#1F2430",
+      "quoteBorder": "#E6B450",
+      "quoteBg": "#0D1017",
+      "link": "#39BAE6",
+      "rule": "#1F2430",
+      "tocBg": "#131721",
+      "headerBg": "#0D1017",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

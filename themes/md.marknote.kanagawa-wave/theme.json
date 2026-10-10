@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.kanagawa-wave",
+  "name": "Kanagawa Wave",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Kanagawa's Wave: the colours of Hokusai's print, sumi ink ground with crystal blue and spring green.",
+  "homepage": "https://github.com/rebelot/kanagawa.nvim",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#16161D",
+      "panel": "transparent",
+      "pane": "#1F1F28",
+      "dialog": "#1F1F28"
+    },
+    "accent": {
+      "color": "#7E9CD8",
+      "ink": "#1F1F28"
+    },
+    "editor": {
+      "bg": "#1F1F28",
+      "activeLine": "#2A2A37",
+      "selection": "#2D4F67",
+      "gutter": "#727169",
+      "fg": "#DCD7BA",
+      "fgStrong": "#FFFFFF",
+      "comment": "#8A8980",
+      "string": "#98BB6C",
+      "regexp": "#E6C384",
+      "number": "#D27E99",
+      "keyword": "#957FB8",
+      "operator": "#C0A36E",
+      "func": "#7E9CD8",
+      "type": "#7AA89F",
+      "heading": "#7FB4CA",
+      "link": "#7FB4CA",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#DCD7BA",
+      "fgSecondary": "#C8C093",
+      "bg": "#1F1F28",
+      "codeBg": "#16161D",
+      "codeBorder": "#363646",
+      "quoteBorder": "#7E9CD8",
+      "quoteBg": "#16161D",
+      "link": "#7FB4CA",
+      "rule": "#363646",
+      "tocBg": "#2A2A37",
+      "headerBg": "#16161D",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

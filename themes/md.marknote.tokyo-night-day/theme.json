@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.tokyo-night-day",
+  "name": "Tokyo Night Day",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Tokyo Night in daylight: cool grey pages with the same blue and purple accents.",
+  "homepage": "https://github.com/enkia/tokyo-night-vscode-theme",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#D0D5E3",
+      "panel": "transparent",
+      "pane": "#E1E2E7",
+      "dialog": "#E1E2E7"
+    },
+    "accent": {
+      "color": "#1F5FC6",
+      "ink": "#FFFFFF"
+    },
+    "editor": {
+      "bg": "#E1E2E7",
+      "activeLine": "#D5D6DB",
+      "selection": "#B6BFE2",
+      "gutter": "#848CB5",
+      "fg": "#2E55AD",
+      "fgStrong": "#1E2A4A",
+      "comment": "#6C7599",
+      "string": "#587539",
+      "regexp": "#2E5857",
+      "number": "#B15C00",
+      "keyword": "#9854F1",
+      "operator": "#006A83",
+      "func": "#2E7DE9",
+      "type": "#007197",
+      "heading": "#2E7DE9",
+      "link": "#2E7DE9",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#2E55AD",
+      "fgSecondary": "#4A5C9A",
+      "bg": "#E1E2E7",
+      "codeBg": "#D0D5E3",
+      "codeBorder": "#C4C8DA",
+      "quoteBorder": "#1F5FC6",
+      "quoteBg": "#D0D5E3",
+      "link": "#2E7DE9",
+      "rule": "#C4C8DA",
+      "tocBg": "#D5D6DB",
+      "headerBg": "#D0D5E3",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

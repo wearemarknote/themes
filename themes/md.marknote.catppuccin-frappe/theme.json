@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.catppuccin-frappe",
+  "name": "Catppuccin Frappé",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Catppuccin's Frappé flavour: the softest of the dark three, pastels on a muted blue-grey.",
+  "homepage": "https://catppuccin.com/",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#292C3C",
+      "panel": "transparent",
+      "pane": "#303446",
+      "dialog": "#303446"
+    },
+    "accent": {
+      "color": "#CA9EE6",
+      "ink": "#303446"
+    },
+    "editor": {
+      "bg": "#303446",
+      "activeLine": "#414559",
+      "selection": "#51576D",
+      "gutter": "#737994",
+      "fg": "#C6D0F5",
+      "fgStrong": "#FFFFFF",
+      "comment": "#838BA7",
+      "string": "#A6D189",
+      "regexp": "#F4B8E4",
+      "number": "#EF9F76",
+      "keyword": "#CA9EE6",
+      "operator": "#99D1DB",
+      "func": "#8CAAEE",
+      "type": "#E5C890",
+      "heading": "#8CAAEE",
+      "link": "#8CAAEE",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#C6D0F5",
+      "fgSecondary": "#B5BFE2",
+      "bg": "#303446",
+      "codeBg": "#292C3C",
+      "codeBorder": "#414559",
+      "quoteBorder": "#CA9EE6",
+      "quoteBg": "#292C3C",
+      "link": "#8CAAEE",
+      "rule": "#414559",
+      "tocBg": "#414559",
+      "headerBg": "#292C3C",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

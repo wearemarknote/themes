@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.everforest-light",
+  "name": "Everforest Light",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Everforest in daylight: warm cream pages with soft greens, a palette made to be easy on the eyes.",
+  "homepage": "https://github.com/sainnhe/everforest",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#F4F0D9",
+      "panel": "transparent",
+      "pane": "#FDF6E3",
+      "dialog": "#FDF6E3"
+    },
+    "accent": {
+      "color": "#55700A",
+      "ink": "#FFFFFF"
+    },
+    "editor": {
+      "bg": "#FDF6E3",
+      "activeLine": "#F4F0D9",
+      "selection": "#E6E2CC",
+      "gutter": "#939F91",
+      "fg": "#5C6A72",
+      "fgStrong": "#3A464C",
+      "comment": "#7E8A80",
+      "string": "#8DA101",
+      "regexp": "#35A77C",
+      "number": "#DF69BA",
+      "keyword": "#F85552",
+      "operator": "#F57D26",
+      "func": "#8DA101",
+      "type": "#3A94C5",
+      "heading": "#3A94C5",
+      "link": "#3A94C5",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#5C6A72",
+      "fgSecondary": "#5C6A72",
+      "bg": "#FDF6E3",
+      "codeBg": "#F4F0D9",
+      "codeBorder": "#E0DCC7",
+      "quoteBorder": "#55700A",
+      "quoteBg": "#F4F0D9",
+      "link": "#3A94C5",
+      "rule": "#E0DCC7",
+      "tocBg": "#F4F0D9",
+      "headerBg": "#F4F0D9",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.flexoki-light",
+  "name": "Flexoki Light",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Steph Ango's Flexoki in light: ink on paper, with colours mixed to sit evenly against it.",
+  "homepage": "https://stephango.com/flexoki",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#F2F0E5",
+      "panel": "transparent",
+      "pane": "#FFFCF0",
+      "dialog": "#FFFCF0"
+    },
+    "accent": {
+      "color": "#205EA6",
+      "ink": "#FFFCF0"
+    },
+    "editor": {
+      "bg": "#FFFCF0",
+      "activeLine": "#F2F0E5",
+      "selection": "#E6E4D9",
+      "gutter": "#6F6E69",
+      "fg": "#100F0F",
+      "fgStrong": "#100F0F",
+      "comment": "#6F6E69",
+      "string": "#66800B",
+      "regexp": "#AF3029",
+      "number": "#A02F6F",
+      "keyword": "#5E409D",
+      "operator": "#BC5215",
+      "func": "#205EA6",
+      "type": "#24837B",
+      "heading": "#205EA6",
+      "link": "#205EA6",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#100F0F",
+      "fgSecondary": "#6F6E69",
+      "bg": "#FFFCF0",
+      "codeBg": "#F2F0E5",
+      "codeBorder": "#DAD8CE",
+      "quoteBorder": "#205EA6",
+      "quoteBg": "#F2F0E5",
+      "link": "#205EA6",
+      "rule": "#DAD8CE",
+      "tocBg": "#F2F0E5",
+      "headerBg": "#F2F0E5",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.light-owl",
+  "name": "Light Owl",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Sarah Drasner's Light Owl: Night Owl for daylight, with the same blues and purples on white.",
+  "homepage": "https://github.com/sdras/night-owl-vscode-theme",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#F0F0F0",
+      "panel": "transparent",
+      "pane": "#FBFBFB",
+      "dialog": "#FBFBFB"
+    },
+    "accent": {
+      "color": "#2AA298",
+      "ink": "#011627"
+    },
+    "editor": {
+      "bg": "#FBFBFB",
+      "activeLine": "#F0F0F0",
+      "selection": "#E0E0E0",
+      "gutter": "#7A94A2",
+      "fg": "#403F53",
+      "fgStrong": "#1B1C2C",
+      "comment": "#7A8398",
+      "string": "#4876D6",
+      "regexp": "#5CA7E4",
+      "number": "#AA0982",
+      "keyword": "#994CC3",
+      "operator": "#0C969B",
+      "func": "#4876D6",
+      "type": "#111111",
+      "heading": "#4876D6",
+      "link": "#4876D6",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#403F53",
+      "fgSecondary": "#5C5E72",
+      "bg": "#FBFBFB",
+      "codeBg": "#F0F0F0",
+      "codeBorder": "#D9D9D9",
+      "quoteBorder": "#2AA298",
+      "quoteBg": "#F0F0F0",
+      "link": "#4876D6",
+      "rule": "#D9D9D9",
+      "tocBg": "#F0F0F0",
+      "headerBg": "#F0F0F0",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.ayu-mirage",
+  "name": "Ayu Mirage",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Ayu's Mirage: the middle one, a soft slate ground with brighter orange, lime and sky.",
+  "homepage": "https://github.com/ayu-theme/ayu-colors",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#1C212B",
+      "panel": "transparent",
+      "pane": "#1F2430",
+      "dialog": "#1F2430"
+    },
+    "accent": {
+      "color": "#FFCC66",
+      "ink": "#1F2430"
+    },
+    "editor": {
+      "bg": "#1F2430",
+      "activeLine": "#242936",
+      "selection": "#2A3F5C",
+      "gutter": "#707A8C",
+      "fg": "#CCCAC2",
+      "fgStrong": "#FFFFFF",
+      "comment": "#707A8C",
+      "string": "#D5FF80",
+      "regexp": "#95E6CB",
+      "number": "#DFBFFF",
+      "keyword": "#FFAD66",
+      "operator": "#F29E74",
+      "func": "#FFD173",
+      "type": "#73D0FF",
+      "heading": "#5CCFE6",
+      "link": "#5CCFE6",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#CCCAC2",
+      "fgSecondary": "#A9AFB8",
+      "bg": "#1F2430",
+      "codeBg": "#1C212B",
+      "codeBorder": "#2D3443",
+      "quoteBorder": "#FFCC66",
+      "quoteBg": "#1C212B",
+      "link": "#5CCFE6",
+      "rule": "#2D3443",
+      "tocBg": "#242936",
+      "headerBg": "#1C212B",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

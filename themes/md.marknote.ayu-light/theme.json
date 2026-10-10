@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.ayu-light",
+  "name": "Ayu Light",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Ayu's light theme: clean white with orange, green and blue in small, bright doses.",
+  "homepage": "https://github.com/ayu-theme/ayu-colors",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#F3F4F5",
+      "panel": "transparent",
+      "pane": "#FCFCFC",
+      "dialog": "#FCFCFC"
+    },
+    "accent": {
+      "color": "#FF9940",
+      "ink": "#1F2328"
+    },
+    "editor": {
+      "bg": "#FCFCFC",
+      "activeLine": "#F3F4F5",
+      "selection": "#D1E4F4",
+      "gutter": "#8A9199",
+      "fg": "#5C6166",
+      "fgStrong": "#1F2328",
+      "comment": "#8A9199",
+      "string": "#86B300",
+      "regexp": "#4CBF99",
+      "number": "#A37ACC",
+      "keyword": "#FA8D3E",
+      "operator": "#ED9366",
+      "func": "#F2AE49",
+      "type": "#2A88CC",
+      "heading": "#2A88CC",
+      "link": "#2A88CC",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#5C6166",
+      "fgSecondary": "#6B7178",
+      "bg": "#FCFCFC",
+      "codeBg": "#F3F4F5",
+      "codeBorder": "#E7E8E9",
+      "quoteBorder": "#FF9940",
+      "quoteBg": "#F3F4F5",
+      "link": "#2A88CC",
+      "rule": "#E7E8E9",
+      "tocBg": "#F3F4F5",
+      "headerBg": "#F3F4F5",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

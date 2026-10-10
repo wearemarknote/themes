@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.rose-pine",
+  "name": "Rosé Pine",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Rosé Pine's main variant: deep plum with pine, foam and iris, for the natural pine, faux fur and a bit of soho vibes.",
+  "homepage": "https://rosepinetheme.com/",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#1F1D2E",
+      "panel": "transparent",
+      "pane": "#191724",
+      "dialog": "#191724"
+    },
+    "accent": {
+      "color": "#C4A7E7",
+      "ink": "#191724"
+    },
+    "editor": {
+      "bg": "#191724",
+      "activeLine": "#21202E",
+      "selection": "#403D52",
+      "gutter": "#6E6A86",
+      "fg": "#E0DEF4",
+      "fgStrong": "#FFFFFF",
+      "comment": "#6E6A86",
+      "string": "#F6C177",
+      "regexp": "#EBBCBA",
+      "number": "#EB6F92",
+      "keyword": "#31748F",
+      "operator": "#908CAA",
+      "func": "#EBBCBA",
+      "type": "#9CCFD8",
+      "heading": "#C4A7E7",
+      "link": "#C4A7E7",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#E0DEF4",
+      "fgSecondary": "#908CAA",
+      "bg": "#191724",
+      "codeBg": "#1F1D2E",
+      "codeBorder": "#26233A",
+      "quoteBorder": "#C4A7E7",
+      "quoteBg": "#1F1D2E",
+      "link": "#C4A7E7",
+      "rule": "#26233A",
+      "tocBg": "#21202E",
+      "headerBg": "#1F1D2E",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.nightfox",
+  "name": "Nightfox",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Nightfox: a deep blue ground with soft red, teal and lavender, made for long evenings.",
+  "homepage": "https://github.com/EdenEast/nightfox.nvim",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#131A24",
+      "panel": "transparent",
+      "pane": "#192330",
+      "dialog": "#192330"
+    },
+    "accent": {
+      "color": "#719CD6",
+      "ink": "#131A24"
+    },
+    "editor": {
+      "bg": "#192330",
+      "activeLine": "#212E3F",
+      "selection": "#29394F",
+      "gutter": "#738091",
+      "fg": "#CDCECF",
+      "fgStrong": "#FFFFFF",
+      "comment": "#8A95A5",
+      "string": "#81B29A",
+      "regexp": "#D67AD2",
+      "number": "#F4A261",
+      "keyword": "#9D79D6",
+      "operator": "#63CDCF",
+      "func": "#719CD6",
+      "type": "#DBC074",
+      "heading": "#719CD6",
+      "link": "#719CD6",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#CDCECF",
+      "fgSecondary": "#AEAFB0",
+      "bg": "#192330",
+      "codeBg": "#131A24",
+      "codeBorder": "#29394F",
+      "quoteBorder": "#719CD6",
+      "quoteBg": "#131A24",
+      "link": "#719CD6",
+      "rule": "#29394F",
+      "tocBg": "#212E3F",
+      "headerBg": "#131A24",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

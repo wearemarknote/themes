@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.flexoki-dark",
+  "name": "Flexoki Dark",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Steph Ango's Flexoki in dark: paper-coloured ink on black, with the same even colours.",
+  "homepage": "https://stephango.com/flexoki",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#1C1B1A",
+      "panel": "transparent",
+      "pane": "#100F0F",
+      "dialog": "#100F0F"
+    },
+    "accent": {
+      "color": "#4385BE",
+      "ink": "#100F0F"
+    },
+    "editor": {
+      "bg": "#100F0F",
+      "activeLine": "#1C1B1A",
+      "selection": "#343331",
+      "gutter": "#878580",
+      "fg": "#CECDC3",
+      "fgStrong": "#FFFCF0",
+      "comment": "#878580",
+      "string": "#879A39",
+      "regexp": "#D14D41",
+      "number": "#CE5D97",
+      "keyword": "#8B7EC8",
+      "operator": "#DA702C",
+      "func": "#4385BE",
+      "type": "#3AA99F",
+      "heading": "#4385BE",
+      "link": "#4385BE",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#CECDC3",
+      "fgSecondary": "#878580",
+      "bg": "#100F0F",
+      "codeBg": "#1C1B1A",
+      "codeBorder": "#282726",
+      "quoteBorder": "#4385BE",
+      "quoteBg": "#1C1B1A",
+      "link": "#4385BE",
+      "rule": "#282726",
+      "tocBg": "#1C1B1A",
+      "headerBg": "#1C1B1A",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

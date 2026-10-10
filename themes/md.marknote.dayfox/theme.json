@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.dayfox",
+  "name": "Dayfox",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Nightfox's daylight sibling: warm off-white pages with deep blue, plum and rust.",
+  "homepage": "https://github.com/EdenEast/nightfox.nvim",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#F2E9E1",
+      "panel": "transparent",
+      "pane": "#F6F2EE",
+      "dialog": "#F6F2EE"
+    },
+    "accent": {
+      "color": "#2848A9",
+      "ink": "#FFFFFF"
+    },
+    "editor": {
+      "bg": "#F6F2EE",
+      "activeLine": "#EFE6DD",
+      "selection": "#DBD1DD",
+      "gutter": "#837A72",
+      "fg": "#3D2B5A",
+      "fgStrong": "#1F1430",
+      "comment": "#7A716A",
+      "string": "#396847",
+      "regexp": "#A440B5",
+      "number": "#AC5402",
+      "keyword": "#6E33CE",
+      "operator": "#287980",
+      "func": "#2848A9",
+      "type": "#955F61",
+      "heading": "#2848A9",
+      "link": "#2848A9",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#3D2B5A",
+      "fgSecondary": "#643F61",
+      "bg": "#F6F2EE",
+      "codeBg": "#F2E9E1",
+      "codeBorder": "#D3C7BB",
+      "quoteBorder": "#2848A9",
+      "quoteBg": "#F2E9E1",
+      "link": "#2848A9",
+      "rule": "#D3C7BB",
+      "tocBg": "#EFE6DD",
+      "headerBg": "#F2E9E1",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

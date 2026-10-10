@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.one-light",
+  "name": "One Light",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Atom's One Light: paper-white surfaces with the same blue, purple and green as One Dark.",
+  "homepage": "https://github.com/atom/atom/tree/master/packages/one-light-syntax",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#EAEAEB",
+      "panel": "transparent",
+      "pane": "#FAFAFA",
+      "dialog": "#FAFAFA"
+    },
+    "accent": {
+      "color": "#2B5FD6",
+      "ink": "#FFFFFF"
+    },
+    "editor": {
+      "bg": "#FAFAFA",
+      "activeLine": "#F0F0F1",
+      "selection": "#E5E5E6",
+      "gutter": "#9D9D9F",
+      "fg": "#383A42",
+      "fgStrong": "#202227",
+      "comment": "#8A8C95",
+      "string": "#50A14F",
+      "regexp": "#0184BC",
+      "number": "#986801",
+      "keyword": "#A626A4",
+      "operator": "#0184BC",
+      "func": "#4078F2",
+      "type": "#B07A00",
+      "heading": "#4078F2",
+      "link": "#4078F2",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#383A42",
+      "fgSecondary": "#4F525B",
+      "bg": "#FAFAFA",
+      "codeBg": "#EAEAEB",
+      "codeBorder": "#DBDBDC",
+      "quoteBorder": "#2B5FD6",
+      "quoteBg": "#EAEAEB",
+      "link": "#4078F2",
+      "rule": "#DBDBDC",
+      "tocBg": "#F0F0F1",
+      "headerBg": "#EAEAEB",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

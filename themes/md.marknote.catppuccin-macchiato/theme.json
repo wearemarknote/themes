@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.catppuccin-macchiato",
+  "name": "Catppuccin Macchiato",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Catppuccin's Macchiato flavour: between Frappé and Mocha, pastels on a deep blue-grey.",
+  "homepage": "https://catppuccin.com/",
+  "license": "MIT",
+  "appearance": "dark",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#1E2030",
+      "panel": "transparent",
+      "pane": "#24273A",
+      "dialog": "#24273A"
+    },
+    "accent": {
+      "color": "#C6A0F6",
+      "ink": "#24273A"
+    },
+    "editor": {
+      "bg": "#24273A",
+      "activeLine": "#363A4F",
+      "selection": "#494D64",
+      "gutter": "#6E738D",
+      "fg": "#CAD3F5",
+      "fgStrong": "#FFFFFF",
+      "comment": "#8087A2",
+      "string": "#A6DA95",
+      "regexp": "#F5BDE6",
+      "number": "#F5A97F",
+      "keyword": "#C6A0F6",
+      "operator": "#91D7E3",
+      "func": "#8AADF4",
+      "type": "#EED49F",
+      "heading": "#8AADF4",
+      "link": "#8AADF4",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#CAD3F5",
+      "fgSecondary": "#B8C0E0",
+      "bg": "#24273A",
+      "codeBg": "#1E2030",
+      "codeBorder": "#363A4F",
+      "quoteBorder": "#C6A0F6",
+      "quoteBg": "#1E2030",
+      "link": "#8AADF4",
+      "rule": "#363A4F",
+      "tocBg": "#363A4F",
+      "headerBg": "#1E2030",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

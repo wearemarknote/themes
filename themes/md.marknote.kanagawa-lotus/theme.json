@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.kanagawa-lotus",
+  "name": "Kanagawa Lotus",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Kanagawa's Lotus: the light side of the print, washi paper with ink, violet and lotus blue.",
+  "homepage": "https://github.com/rebelot/kanagawa.nvim",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#E5DDB0",
+      "panel": "transparent",
+      "pane": "#F2ECBC",
+      "dialog": "#F2ECBC"
+    },
+    "accent": {
+      "color": "#4D699B",
+      "ink": "#FFFFFF"
+    },
+    "editor": {
+      "bg": "#F2ECBC",
+      "activeLine": "#E7DBA0",
+      "selection": "#D5CEA3",
+      "gutter": "#8A8980",
+      "fg": "#545464",
+      "fgStrong": "#2B2B3C",
+      "comment": "#716E61",
+      "string": "#6F894E",
+      "regexp": "#CC6D00",
+      "number": "#B35B79",
+      "keyword": "#624C83",
+      "operator": "#77713F",
+      "func": "#4D699B",
+      "type": "#597B75",
+      "heading": "#5D57A3",
+      "link": "#5D57A3",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#545464",
+      "fgSecondary": "#43436C",
+      "bg": "#F2ECBC",
+      "codeBg": "#E5DDB0",
+      "codeBorder": "#DCD5AC",
+      "quoteBorder": "#4D699B",
+      "quoteBg": "#E5DDB0",
+      "link": "#5D57A3",
+      "rule": "#DCD5AC",
+      "tocBg": "#E7DBA0",
+      "headerBg": "#E5DDB0",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "md.marknote.vitesse-light",
+  "name": "Vitesse Light",
+  "version": "1.0.0",
+  "author": "Marknote",
+  "description": "Anthony Fu's Vitesse in light: white pages, grey-green text, muted reds and greens.",
+  "homepage": "https://github.com/antfu/vscode-theme-vitesse",
+  "license": "MIT",
+  "appearance": "light",
+  "minMarknoteVersion": "1.9.0",
+  "material": "none",
+  "colors": {
+    "chrome": {
+      "window": "#F7F7F7",
+      "panel": "transparent",
+      "pane": "#FFFFFF",
+      "dialog": "#FFFFFF"
+    },
+    "accent": {
+      "color": "#1C6B48",
+      "ink": "#FFFFFF"
+    },
+    "editor": {
+      "bg": "#FFFFFF",
+      "activeLine": "#F7F7F7",
+      "selection": "#E8E8E8",
+      "gutter": "#999999",
+      "fg": "#393A34",
+      "fgStrong": "#1A1A18",
+      "comment": "#8A9A8A",
+      "string": "#B56959",
+      "regexp": "#AB5E3F",
+      "number": "#2F798A",
+      "keyword": "#AB5959",
+      "operator": "#AB5E3F",
+      "func": "#59873A",
+      "type": "#2E8F82",
+      "heading": "#1C6B48",
+      "link": "#1C6B48",
+      "brandCaret": false
+    },
+    "preview": {
+      "fg": "#393A34",
+      "fgSecondary": "#5A5B55",
+      "bg": "#FFFFFF",
+      "codeBg": "#F7F7F7",
+      "codeBorder": "#E6E6E6",
+      "quoteBorder": "#1C6B48",
+      "quoteBg": "#F7F7F7",
+      "link": "#1C6B48",
+      "rule": "#E6E6E6",
+      "tocBg": "#F7F7F7",
+      "headerBg": "#F7F7F7",
+      "scrollThumb": "#4D7F7F7F",
+      "scrollThumbHover": "#807F7F7F"
+    }
+  }
+}
